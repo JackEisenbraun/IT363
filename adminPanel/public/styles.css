@@ -92,7 +92,7 @@ h1{
 /* Containers and such */
 .changeFAQBox{
     background-color: #77DD77;
-    height: 20em;
+    height: 25em;
     width: 35em;
     border: 8px solid black;
     border-radius: 5px;
@@ -100,7 +100,7 @@ h1{
 }
 .changeDescriptionsBox{
     background-color: #77DD77;
-    height: 20em;
+    height: 25em;
     width: 35em;
     border: 8px solid black;
     border-radius: 5px;
