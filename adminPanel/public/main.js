@@ -13,3 +13,10 @@ document.querySelectorAll('.functionButtonLayout').forEach(group => {
     });
   });
 });
+
+const searchButton = document.querySelector('.searchButton');
+searchButton.addEventListener('click',function () {
+  const searchBox = document.querySelector('[data-query="faqSearch"]');
+  const text =  searchBox.value;
+    console.log('User input ' + text);
+});

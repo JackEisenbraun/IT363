@@ -149,6 +149,12 @@ h1{
     background-color: #ff1d05;
 }
 
+.submitChangeButton{
+    height: 3em;
+    width: 8em;
+    background-color: #ff1d05;
+}
+
 .addButton{
     height: 1.5em;
     width: 1.5em;
