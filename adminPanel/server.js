@@ -3,9 +3,32 @@ require('dotenv').config();
 const express = require('express');
 const path = require('path');
 const mysql = require('mysql2/promise');
+const PORT = 3000;
+
+
 
 const app = express();
-const PORT = 3000;
+app.use(express.static(path.join(__dirname, 'public')));
+app.get('/faqSearch', function (req, res) {
+  const searchText = req.query.q;
+  console.log('Search Received: ' + searchText);
+  res.json({received: searchText})
+});
+app.get('/webInfoSearch', function (req, res) {
+  const searchText = req.query.q;
+  console.log('Search Received: ' + searchText);
+  res.json({received: searchText})
+});
+app.get('/imageSearch', function (req, res) {
+  const searchText = req.query.q;
+  console.log('Search Received: ' + searchText);
+  res.json({received: searchText})
+});
+
+
+app.listen(PORT, function () {
+  console.log('Server running on port ' + PORT)
+});
 
 const pool = mysql.createPool({
   host: process.env.DB_HOST,
