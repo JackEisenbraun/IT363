@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang ="en">
+
+
+    <head>
+        <meta charset="UTF-8">
+        <link rel="stylesheet" href="/styles.css">
+        <title>Admin Panel</title>
+
+
+    </head>
+
+    <body>
+        <header>
+            <h1>Welcome to the admin panel</h1>
+        </header>
+        <div>
+            <div class="topContainers">
+                <div class='changeFAQBox'>
+                    <div class="titleCardBox">
+                        <h3>Change FAQ</h3>
+                    </div>
+
+                    <div>
+                        <input class='textEditBox'data-query='faqSearch' type='text' placeholder='Search Questions Here'>
+                    </div>
+                    <div>
+                         <label><button data-search='faqSearchBtn' class='searchButton'>Submit Search</button></label>
+                    </div>
+
+                    <div>
+                        <div class="functionButtonLayout">
+                            <label><div class="functionButtons">
+                                <input class="addButton" data-mode="addButtonFAQ" type="checkbox">Add
+                            </div></label>
+                            <label><div class="functionButtons">
+                                <input class="editButton" data-mode="editButtonFAQ" type="checkbox">Edit
+                            </div></label>
+                            <label><div class="functionButtons">
+                                <input class ="deleteButton"data-mode="deleteButtonFAQ" type="checkbox">Delete
+                            </div></label>
+                        </div>
+                        <div>
+                            <div>Question &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;  Response</div>
+                            <textarea class='changeDatabaseBox' placeholder="Make changes here"></textarea>
+                            <textarea class='changeDatabaseBox' placeholder="Make changes here"></textarea>
+                            <label><div> <button class="submitChangeButton"data-submitbtn="submitBtnFAQ">Submit Change</button></div></label>
+                        </div>
+
+                    </div>
+                </div>
+
+
+                <div class='changeDescriptionsBox'>
+                    <div class="titleCardBox">
+                        <h3>Change Website Information</h3>
+                    </div>
+                    <div>
+                        <input class='textEditBox'type="text"data-query='webInfoSearch' placeholder="Search Descriptions Here">
+
+                    </div>
+                    <div>
+                         <label><button data-search='infoSearchBtn' class='searchButton'>Submit Search</button></label>
+                    </div>
+                    <div>
+                        <div class="functionButtonLayout">
+                            <label><div class="functionButtons">
+                                <input class="addButton" data-mode="addButtonWebInfo" type="checkbox">Add
+                            </div></label>
+                            <label><div class="functionButtons">
+                                <input class="editButton" data-mode="editButtonWebInfo" type="checkbox">Edit
+                            </div></label>
+                            <label><div class="functionButtons">
+                                <input class ="deleteButton"data-mode="deleteButtonWebInfo" type="checkbox">Delete
+                            </div></label>
+                        </div>
+                        <div>Question &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;  Response</div>
+                        <textarea class='changeDatabaseBox' placeholder="Make changes here"></textarea>
+                        <textarea class='changeDatabaseBox' placeholder="Make changes here"></textarea>
+                        <label><div> <button class="submitChangeButton"data-submitbtn="submitBtnWebInfo">Submit Change</button></div></label>
+                    </div>
+                </div>
+
+             </div>
+
+        <div class="bottomContainer">
+            <div class="changeImageBox">
+                <div>
+                    <div class="titleCardBox">
+                        <h3>Edit Images</h3>
+                    </div>
+                    <div class="test">
+                        <div>
+                            <div>
+                                <input class='imageSearchBox'type="text"data-query='imageSearch'placeholder="Search Images by Description Here">
+                            </div>
+                            <div>
+                                 <label><button data-search='imageSearchBtn' class='searchButton'>Submit Search</button></label>
+                            </div>
+                            <div>
+                                <div class="functionButtonLayout">
+                                    <label><div class="functionButtons">
+                                        <input class="addButton" data-mode="addButtonImage" type="checkbox">Add
+                                    </div></label>
+                                    <label><div class="functionButtons">
+                                        <input class="editButton" data-mode="editButtonImage" type="checkbox">Edit
+                                    </div></label>
+                                    <label><div class="functionButtons">
+                                        <input class ="deleteButton"data-mode="deleteButtonImage" type="checkbox">Delete
+                                    </div></label>
+                                </div>
+                                <textarea class='changeDatabaseBox' placeholder="Make changes here"></textarea>
+                                <label><div> <button class="submitChangeButton"data-submitbtn="submitBtnImage">Submit Change</button></div></label>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="imageDescription">
+                    <div>
+                        <p>Edit Description</p>
+                    </div>
+                    <div>
+                      <textarea class='changeDatabaseBox' placeholder="Make changes here"></textarea>
+                    </div>
+
+                </div>
+                <div class="imageResultsBox">
+                    <div>
+                        <p>Upload Image</p>
+                    </div>
+                    <div>
+                         <textarea class='changeDatabaseBox' placeholder="Make changes here"></textarea>
+                    </div>
+
+                </div>
+            </div>
+
+          </div>
+        </div>
+
+
+        <script src="/main.js"></script>
+    </body>
+</html>
