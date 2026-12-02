@@ -119,6 +119,8 @@ h1{
     background-color: lightgray;
 }
 .changeImageBox{
+    display:flex;
+    flex-direction: row;
     background-color: #77DD77;
     height: 25em;
     width: 80em;
@@ -139,6 +141,24 @@ h1{
     background-color: lightgray;
     text-wrap: pretty;
     resize: none;
+}
+.imageDescription{
+    height: 25em;
+    width: 20em;
+    display:flex;
+    flex-direction: column;
+    justify-content: center;
+}
+.imageResultsBox{
+    display:flex;
+    flex-direction: column;
+    justify-content: center;
+    height: 25em;
+    width: 30em;
+}
+.test{
+    height:18.5em;
+    width:25em;
 }
 
 /* Buttons */

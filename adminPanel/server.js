@@ -25,11 +25,6 @@ app.get('/imageSearch', function (req, res) {
   res.json({received: searchText})
 });
 
-
-app.listen(PORT, function () {
-  console.log('Server running on port ' + PORT)
-});
-
 const pool = mysql.createPool({
   host: process.env.DB_HOST,
   user: process.env.DB_USER,
