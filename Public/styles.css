@@ -195,8 +195,8 @@ form button {
 }
 
 .hero {
-    height: 350px;
-    background-image: url("PageHeader1.png");
+    height: 450px;
+    background-image: url("/images/truckHeader.jpg");
     background-size: cover;
     background-position: center;
     display: flex;
@@ -214,4 +214,57 @@ form button {
 
 .top-bar a:hover {
     text-decoration: underline;
+}
+
+.faq-carousel {
+    border: 1px solid #ccc;
+    padding: 25px;
+}
+
+.faq-slide h3 {
+    margin-top: 0;
+}
+
+.faq-controls {
+    margin-top: 25px;
+}
+
+.faq-controls button {
+    margin: 4px;
+}
+
+.faq-controls span {
+    margin: 0 10px;
+}
+
+@media (max-width: 700px) {
+    header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+    }
+
+    nav a {
+        margin-left: 0;
+    }
+
+    .hero h1 {
+        font-size: 26px;
+        text-align: center;
+    }
+}
+
+.employee-image {
+    display: block;
+    width: 800px;
+    max-width: 100%;
+    height: auto;
+    margin: 25px auto;
+    border-radius: 5px;
 }
