@@ -2,8 +2,10 @@
 <html>
 
 <head>
-    <title>Winks Towing Service - Home</title>
+    <title>Admin Login - Winks Towing Service</title>
     <link rel="stylesheet" href="styles.css">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1">
 </head>
 
 <body>
@@ -29,62 +31,28 @@
     </header>
 
     <div class="hero">
-        <h1>WINKS TOWING SERVICE</h1>
+        <h1>ADMIN LOGIN</h1>
     </div>
 
     <main>
 
-        <h2>Welcome to Winks Towing Service!</h2>
+        <h2>Admin Login</h2>
 
         <p>
-            Winks Towing Service is a family-owned towing business
-            located in Bloomington, Illinois. We have been serving
-            the Central Illinois area since 1970.
+            Please enter your username and password.
         </p>
 
-        <p>
-            Our goal is to provide reliable and affordable towing
-            services while helping customers get back on the road.
-        </p>
+        <form action="/login" method="POST">
 
-        <h2>Our Services</h2>
+            <label for="username">Username:</label>
+            <input type="text" id="username" name="username" required>
 
-        <p>
-            We provide towing and vehicle recovery services
-            throughout Central Illinois.
-        </p>
+            <label for="password">Password:</label>
+            <input type="password" id="password" name="password" required>
 
-        <p>
-            Whether your vehicle has broken down or been involved
-            in an accident, Winks Towing Service is here to help.
-        </p>
+            <button type="submit">Log In</button>
 
-        <h2>Recovery Work</h2>
-
-        <p>
-            Want to see some examples of our work?
-            Visit our Recovery Work page to view photos
-            of vehicles we have recovered.
-        </p>
-
-        <p>
-            <a href="recoverywork.html">View Recovery Work</a>
-        </p>
-
-        <h2>Contact Us</h2>
-
-        <p>
-            Need assistance or have a question?
-            Contact Winks Towing Service today!
-        </p>
-
-        <p>
-            Phone: (309) 828-7812
-        </p>
-
-        <p>
-            <a href="ContactUs.html">Visit Our Contact Page</a>
-        </p>
+        </form>
 
     </main>
 
