@@ -97,7 +97,6 @@ main img {
     height: auto;
 }
 
-
 footer {
     background-color: #111;
     color: white;
@@ -196,7 +195,7 @@ form button {
 
 .hero {
     height: 450px;
-    background-image: url("/images/truckHeader.jpg");
+    background-image: url("Truck Header.jpg");
     background-size: cover;
     background-position: center;
     display: flex;
@@ -216,25 +215,22 @@ form button {
     text-decoration: underline;
 }
 
-.faq-carousel {
+details {
     border: 1px solid #ccc;
-    padding: 25px;
+    margin-bottom: 15px;
 }
 
-.faq-slide h3 {
-    margin-top: 0;
+summary {
+    background-color: #800020;
+    color: white;
+    padding: 15px;
+    font-weight: bold;
+    cursor: pointer;
 }
 
-.faq-controls {
-    margin-top: 25px;
-}
-
-.faq-controls button {
-    margin: 4px;
-}
-
-.faq-controls span {
-    margin: 0 10px;
+details p {
+    padding: 15px;
+    margin: 0;
 }
 
 @media (max-width: 700px) {
